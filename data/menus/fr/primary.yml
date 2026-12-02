@@ -17,11 +17,13 @@ items:
   descendants_targets: []
 - title: Nos clients et partenaires
   slug: nos-clients-et-partenaires
-  target: ''
-  kind: blank
+  target: "/nos-clients-et-partenaires/"
+  kind: page
   new_tab: false
   children: []
   descendants_targets: []
+  path: "/pages/nos-clients-et-partenaires"
+  file: content/fr/pages/nos-clients-et-partenaires/_index.html
 - title: Restons curieux et ouverts
   slug: restons-curieux-et-ouverts
   target: ''
